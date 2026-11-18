@@ -376,22 +376,30 @@ document.addEventListener('DOMContentLoaded', () => {
 // álbum de fotos compartido, formulario de RSVP, etc.).
 function openLocation(location) {
     const urls = {
-        // PENDIENTE: poner los enlaces de Google Maps de los lugares reales
         ceremony: 'https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n+Las+Mar%C3%ADas+Playa+Moderna+Santo+Domingo+Este',
         reception: 'https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n+Las+Mar%C3%ADas+Playa+Moderna+Santo+Domingo+Este'
     };
-    const url = urls[location];
-    if (url) {
-        window.open(url, '_blank', 'noopener');
-    }
+    abrirEnlace(urls[location]);
 }
 
-// Álbum compartido de Google Fotos (antes: https://photos.app.goo.gl/p9PGQHWrvLG1Bpj28)
-// PENDIENTE: álbum compartido de José y Beliza
-const PHOTO_ALBUM_URL = 'https://photos.google.com/';
+// Abre un enlace en una pestaña nueva (funciona también en navegadores
+// que bloquean window.open, como algunos visores dentro de apps)
+function abrirEnlace(url) {
+    if (!url) return;
+    const a = document.createElement('a');
+    a.href = url;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+}
+
+// Álbum compartido de Google Fotos de Pamela y Emanuel
+const PHOTO_ALBUM_URL = 'https://photos.app.goo.gl/vs3C2qmTRhxfsLSDA';
 
 function sharePhotos() {
-    // Plantilla de muestra: el botón no abre nada
+    abrirEnlace(PHOTO_ALBUM_URL);
 }
 
 // Código de vestimenta: imagen flotante (vive en regalo-modal.js)
@@ -419,9 +427,10 @@ function showGifts() {
 }
 
 // Confirmación de asistencia (Google Form)
-// (antes: https://docs.google.com/forms/d/e/1FAIpQLSdIYoM33yAkMmS4DZCRVmO9_IE0gZT4eEw8cV0r2PgWlYE0Ag/viewform?usp=header)
+const RSVP_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSccWq4xCW74gQrVGMY31NviM7ZkMLYmKLi4VAEbRKbG_Eegmg/viewform';
+
 function confirmAttendance() {
-    // Plantilla de muestra: el botón no abre nada
+    abrirEnlace(RSVP_FORM_URL);
 }
 
 // Sistema de Toast
