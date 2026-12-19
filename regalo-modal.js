@@ -12,20 +12,13 @@
         mesaRegalosUrl: '',
         titulares: [
             {
-                nombre: 'Ester Pamela Nuez Encarnación',
+                nombre: 'Ester Pamela Nuez',
                 cuentas: [
-                    ['Banco · Ahorro', '000-000000-0']
+                    ['Banreservas · Cuenta corriente', '9607486546'],
+                    ['Banco Popular · Cuenta corriente', '813493871']
                 ],
-                cedula: '000-0000000-0',
-                correo: 'pamela@ejemplo.com'
-            },
-            {
-                nombre: 'Emanuel Mata Antigua',
-                cuentas: [
-                    ['Banco · Ahorro', '000-000000-0']
-                ],
-                cedula: '000-0000000-0',
-                correo: 'emanuel@ejemplo.com'
+                cedula: '402-3194645-6',
+                correo: ''
             }
         ]
     };
@@ -33,8 +26,8 @@
     function holder(h) {
         return '<div class="rg-holder"><div class="rg-holder-name">' + h.nombre + '</div>' +
             h.cuentas.map(function (c) { return row(c[0], c[1]); }).join('') +
-            row('Cédula', h.cedula) +
-            row('Correo', h.correo) +
+            (h.cedula ? row('RNC', h.cedula) : '') +
+            (h.correo ? row('Correo', h.correo) : '') +
             '</div>';
     }
 
@@ -163,6 +156,7 @@
                 '<button type="button" class="rg-close" aria-label="Cerrar">&times;</button>' +
                 '<picture><source media="(max-width: 640px)" srcset="' + DRESS_IMG_MOVIL + '">' +
                 '<img src="' + DRESS_IMG + '" alt="Paleta de colores, vestimenta formal. Tonos sugeridos: verde salvia, verde oliva, terracota, naranja quemado, camel, chocolate, burgundy, borgoña y negro." loading="lazy"></picture>' +
+              '<p class="rg-dress-nota">El blanco y sus tonos parecidos (marfil, crema, perla, champán y beige claro) están reservados para la novia.</p>' +
               '</div>' +
             '</div>');
         const o = document.getElementById('rgDressOverlay');
