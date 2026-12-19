@@ -1,5 +1,5 @@
 /* =========================================================
-   Boda Ester & Emanuel — lógica de la invitación
+   Boda Pamela & Emanuel — lógica de la invitación
    ========================================================= */
 
 // ---------- CONFIGURACIÓN (editar para cada boda) ----------
