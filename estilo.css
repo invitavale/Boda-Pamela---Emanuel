@@ -480,3 +480,8 @@ p { margin: 0; }
 .v-adultos { margin-top: .7rem; padding-top: .6rem; border-top: 1px solid rgba(214, 184, 104, .45); }
 .c-desde { font-family: 'Cormorant Garamond', serif; font-size: .85rem; line-height: 1.3; margin-top: .25rem; }
 .v-gracias { font-family: 'Pinyon Script', cursive; font-size: 1.45rem; line-height: 1.15; color: var(--oro-claro); margin-top: .6rem; }
+/* Hoja de transferencia pegada debajo del cuadro verde de Regalos */
+.transf-zona { margin-top: -1.6rem; padding-top: 0; }
+.transf-zona .papel-transf { z-index: 1; padding-top: 1.6rem; }
+.transf-zona::before { top: -.9rem; left: 0; }
+.etq-regalo { top: 1.4rem; }
