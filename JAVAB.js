@@ -7,8 +7,8 @@ const FECHA_BODA = '2027-01-23T18:00:00-04:00';
 // Confirmación de asistencia: formulario de Google
 const RSVP_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSccWq4xCW74gQrVGMY31NviM7ZkMLYmKLi4VAEbRKbG_Eegmg/viewform';
 const UBICACIONES = {
-    ceremony: 'https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n+Las+Mar%C3%ADas+Playa+Moderna+Santo+Domingo+Este',   // Salón Las Marías
-    reception: 'https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n+Las+Mar%C3%ADas+Playa+Moderna+Santo+Domingo+Este'
+    ceremony: 'https://share.google/cfmA2k6o2KYIuLcHI',   // Salón Las Marías
+    reception: 'https://share.google/cfmA2k6o2KYIuLcHI'
 };
 
 let isPlaying = false;
