@@ -1,5 +1,5 @@
 /* =========================================================
-   Boda Pamela & Emanuel — diseño verde oliva (toile + papel)
+   Boda Ester & Emanuel — diseño verde oliva (toile + papel)
    ========================================================= */
 :root {
     --oliva: #5C6A3A;
@@ -467,13 +467,13 @@ p { margin: 0; }
 .ip-num span:empty::before { content: '—'; }
 .ip-nombres { font-family: var(--names); font-size: 1.9rem; line-height: 1.1; margin: .1rem 0 .4rem; color: #2E2E2A; }
 
-/* Pamela & Emanuel: hoja de transferencia a la izquierda, etiqueta "Datos bancarios" a la derecha */
+/* Ester & Emanuel: hoja de transferencia a la izquierda, etiqueta "Datos bancarios" a la derecha */
 .transf-zona::before { left: 30.5%; }
 .etq-regalo { left: auto; right: 6%; }
 .papel-transf { margin-left: 6%; }
 .hf-regalo { left: -4%; transform: rotate(20deg) scaleX(-1); }
 .c-titular { font-family: var(--caps); font-size: .9rem; letter-spacing: .04em; margin: .1rem 0 .35rem; }
-/* Pamela & Emanuel: cierre de la hoja de transferencia y nota de solo adultos */
+/* Ester & Emanuel: cierre de la hoja de transferencia y nota de solo adultos */
 .c-gracias { font-family: 'Pinyon Script', cursive; font-size: 1.35rem; color: var(--oro); margin-top: .8rem; line-height: 1.15; }
 .c-verso { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: .82rem; line-height: 1.35; color: var(--gris); margin-top: .5rem; }
 .c-verso span { display: block; font-style: normal; font-family: var(--caps); font-size: .62rem; letter-spacing: .08em; margin-top: .25rem; }
